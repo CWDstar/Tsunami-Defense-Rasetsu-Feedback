@@ -1,0 +1,8 @@
+﻿blank_issues_enabled: false
+contact_links:
+  - name: 主仓库 / Source Repository
+    url: https://github.com/CWDstar/Tsunami-Defense-Rasetsu
+    about: 查看源码、版本说明与 Release
+  - name: 最新版本 / Latest Releases
+    url: https://github.com/CWDstar/Tsunami-Defense-Rasetsu/releases
+    about: 下载最新版本
